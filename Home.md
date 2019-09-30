@@ -13,19 +13,19 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Downloads
 
-- [[**Pendulum**][1]]: Pendulum Node releases
-- [**Pendulum-SDK**](2): Pendulum SDK releases
-- [**Pendulum-SDK-Core**](npm-sdk-core): SDK core package on [npm](https://www.npmjs.com)
-- [**Nautilus**](wallet-release): Nautilus Wallet releases (not yet public)
+- [**Pendulum**][pendulum-release]: Pendulum Node releases
+- [**Pendulum-SDK**][sdk-release]: Pendulum SDK releases
+- [**Pendulum-SDK-Core**][npm-sdk-core]: SDK core package on [npm](https://www.npmjs.com)
+- [**Nautilus**][wallet-release]: Nautilus Wallet releases (not yet public)
 
-[2]: https://github.com/HelixNetwork/pendulum-sdk/releases
+[sdk-release]: https://github.com/HelixNetwork/pendulum-sdk/releases
 [wallet-release]: https://github.com/HelixNetwork/nautilus/releases
 [npm-sdk-core]: https://www.npmjs.com/package/@helixnetwork/core
 [npm-sdk-converter]: https://www.npmjs.com/package/@helixnetwork/converter
 [npm-sdk-sha3]: https://www.npmjs.com/package/@helixnetwork/sha3
 [npm-sdk-winternitz]: https://www.npmjs.com/package/@helixnetwork/winternitz
 [npm-sdk-http-client]: https://www.npmjs.com/package/@helixnetwork/http-client
-[1]: https://github.com/HelixNetwork/pendulum/releases
+[pendulum-release]: https://github.com/HelixNetwork/pendulum/releases
 
 # Get in Touch
 If you have any questions feel free to [contact us](https://hlx.ai/contact.html) and [join our Discord](https://discord.gg/7uvHUtS) to meet the community and developers.
