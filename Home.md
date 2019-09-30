@@ -6,10 +6,10 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Quick Navigation
 
-| About Pendulum             | Community              | Setup          | Technical Documentation                  |
+| Overview             | Community              | Setup          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [About Pendulum](Pendulum-overview) | [Community](Pendulum-community)       | [Setup](setup) | [Technical Documentation](Pendulum-technical-documentation)|
-| Introducing Pendulum - What is its purpose? | About the open-source project, the community and our contribution guidelines | A step-by-step guide to running Pendulum | Detailed technical documentation on Pendulum and it's components |
+| [Overview](overview) | [Community](community)       | [Setup](setup) | [Technical Documentation](technical-documentation)|
+| Introducing Pendulum - What is its purpose and how does it briefly operate? | About the open-source project, the community and our contribution guidelines | A step-by-step guide to running Pendulum | Detailed technical documentation on Pendulum and it's components |
 
 # Get in Touch
 If you have any questions feel free to [contact us](https://hlx.ai/contact.html) and [join our Discord](https://discord.gg/7uvHUtS) to meet the community and developers.
