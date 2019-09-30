@@ -13,10 +13,10 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Downloads
 
-- [**Pendulum-Releases**](pendulum-release): Pendulum Node releases
-- [**Pendulum-SDK-Releases**](sdk-release): Pendulum SDK releases
-- [**Pendulum-SDK-Core**](npm-sdk-core): SDK core package on [npm-registry](https://www.npmjs.com)
-- [**Nautilus-Releases**](wallet-release): Nautilus Wallet releases
+- [**Pendulum**](pendulum-release): Pendulum Node releases
+- [**Pendulum-SDK**](sdk-release): Pendulum SDK releases
+- [**Pendulum-SDK-Core**](npm-sdk-core): SDK core package on [npm](https://www.npmjs.com)
+- [**Nautilus**](wallet-release): Nautilus Wallet releases (not yet public)
 
 # Get in Touch
 If you have any questions feel free to [contact us](https://hlx.ai/contact.html) and [join our Discord](https://discord.gg/7uvHUtS) to meet the community and developers.
