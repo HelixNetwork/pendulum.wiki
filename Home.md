@@ -11,12 +11,17 @@ This wiki is the main source of documentation for developers working with (or co
 | - [Overview](overview) | - [Community](community)       | - [Setup](setup) | - [Technical Documentation](technical-documentation) |
 | Introducing Pendulum - What is its purpose and how does it briefly operate? | About the open-source project, the community and our contribution guidelines | A step-by-step guide to running Pendulum | Detailed technical documentation on Pendulum and it's components |
 
-# Downloads
+# References
+## Downloads
 
 - [**Pendulum**][pendulum-release]: Pendulum Node latest release
 - [**Pendulum-SDK**][sdk-release]: Pendulum SDK latest release
 - [**Pendulum-SDK-Core**][npm-sdk-core]: SDK core package on [npm](https://www.npmjs.com)
 - [**Nautilus**][wallet-release]: Nautilus Wallet latest release (not yet public)
+
+## Docs
+
+- [**API Documentation**](https://app.swaggerhub.com/apis-docs/Helix-Network/Pendulum/1.0.0): 1.0.0 Pendulum API documentation hosted on [swagger-hub](https://app.swaggerhub.com)
 
 # Get in Touch
 If you have any questions feel free to [contact us](https://hlx.ai/contact.html) and [join our Discord](https://discord.gg/7uvHUtS) to meet the community and developers.
