@@ -6,9 +6,9 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Quick Navigation
 
-| About Pendulum             | Project & Community              | Setup Guide          | Technical Documentation                  |
+| About Pendulum             | Community              | Setup          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [About Pendulum](Pendulum-overview) | [Project & Community](Pendulum-project-and-community)       | [Setup Guide](Setting-up-Pendulum) | [Technical Documentation](Pendulum-technical-documentation)|
+| [About Pendulum](Pendulum-overview) | [Community](Pendulum-community)       | [Setup](setup) | [Technical Documentation](Pendulum-technical-documentation)|
 | Introducing Pendulum - What is its purpose? | About the open-source project, the community and our contribution guidelines | A step-by-step guide to running Pendulum | Detailed technical documentation on Pendulum and it's components |
 
 # Get in Touch
