@@ -13,7 +13,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Downloads
 
-- [**Pendulum**](1): Pendulum Node releases
+- [[**Pendulum**][1]]: Pendulum Node releases
 - [**Pendulum-SDK**](2): Pendulum SDK releases
 - [**Pendulum-SDK-Core**](npm-sdk-core): SDK core package on [npm](https://www.npmjs.com)
 - [**Nautilus**](wallet-release): Nautilus Wallet releases (not yet public)
