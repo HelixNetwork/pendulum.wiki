@@ -24,10 +24,17 @@ This wiki is the main source of documentation for developers working with (or co
 - [**API Documentation**](https://app.swaggerhub.com/apis-docs/Helix-Network/Pendulum/1.0.0): 1.0.0 Pendulum API documentation hosted on [swagger-hub](https://app.swaggerhub.com)
 
 # Get in Touch
+[![discord][1]][2] [![matrix][3]][4]
+
 If you have any questions feel free to [contact us](https://hlx.ai/contact.html) and [join our Discord](https://discord.gg/7uvHUtS) to meet the community and developers.
 
 
+[1]: https://img.shields.io/discord/410771391600656395.svg?label=discord
+[2]: https://discord.gg/7uvHUtS
+[3]: https://img.shields.io/matrix/helixnetwork:matrix.org.svg?label=matrix
+[4]: https://riot.im/app/#/room/#helixnetwork:matrix.org
 
+[15]: https://discord.gg/PjAKR8q
 [pendulum-release]: https://github.com/HelixNetwork/pendulum/releases/latest
 [sdk-release]: https://github.com/HelixNetwork/pendulum-sdk/releases/latest
 [wallet-release]: https://github.com/HelixNetwork/nautilus/releases/latest
