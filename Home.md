@@ -15,7 +15,7 @@ This wiki is the main source of documentation for developers working with (or co
 - [**Pendulum**][pendulum-release]: Pendulum Node latest release
 - [**Pendulum-SDK**][sdk-release]: Pendulum SDK latest release
 - [**Pendulum-SDK-Core**][npm-sdk-core]: SDK core package on [npm](https://www.npmjs.com)
-- [**Nautilus**][wallet-release]: Nautilus Wallet latest release (not yet public)
+- [**Nautilus**][wallet-release]: Nautilus Wallet latest release
 
 ## Docs
 
