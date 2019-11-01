@@ -47,9 +47,9 @@ Put in words, there is some round such that at least 2/3 valid milestones _in th
 
 **Snapshot** is a short representation of the DAG state, which however, does not contain any transaction data. Instead, it only contains the account addresses and balances and thus completely indifferent to the data transactions. Thus, it is impossible to tell if a given transaction is accounted in a given snapshot or not. Snapshots are useful as they significantly reduce the processing overhead for verification.
 
-**Latest Snapshot** is an in-memory representation of the account balances.
+**Latest Snapshot** is an in-memory representation of the account balances, that gets updated with each round.
 
-**Local Snapshot** are files built using the latest snapshot containing account addresses and balances and meta data saved to the disk. It's an optional feature. Local snapshots, but it's updated more frequently
+**Local Snapshot** is an optional feature that enables frequently saving, the latest snapshot containing account addresses, balances and meta data, to disk. It's an optional feature. 
 
 
 
